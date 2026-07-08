@@ -396,6 +396,7 @@ def write_mod_list(mods: Iterable[Mod], file_path: Path) -> None:
 
     # Mod list
     mod_list = xml.Element("modList")
+    root.append(mod_list)
 
     mod_list_ids = xml.Element("ids")
     mod_list.append(mod_list_ids)
