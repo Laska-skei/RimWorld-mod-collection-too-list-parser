@@ -37,8 +37,8 @@ def main():
 
     # Get collection id
     collection_id: int
-    if args.collection_url is not None:
-        collection_id = int(args.collection_url)
+    if args.collection_id is not None:
+        collection_id = int(args.collection_id)
     elif args.collection_url is not None:
         id = get_id_from_url(args.collection_url)
         if id is None:
